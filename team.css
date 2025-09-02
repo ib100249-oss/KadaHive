@@ -1,0 +1,93 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #599ee8;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+nav a {
+  color: #4848e6;
+  text-decoration: none;
+}
+
+section {
+  padding: 2rem;
+}
+footer {
+  background-color: #00ddff;
+  text-align: center;
+  padding: 1rem;
+}
+  .contact-box {
+      background: white;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+      width: 300px;
+    }
+    .contact-box h2 {
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    .contact-box input, 
+    .contact-box textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0 15px 0;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      resize: none;
+    }
+    .contact-box button {
+      width: 100%;
+      padding: 12px;
+      background-color: #04363f;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .contact-box button:hover {
+      background-color: #6ffd76;
+    }
+    .signin-section {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #ffffff;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  text-align: center;
+}
+
+.signin-section h2 {
+  margin-bottom: 20px;
+}
+
+.signin-section input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+.signin-section button {
+  width: 100%;
+  padding: 12px;
+  background-color: #2d2d86;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.signin-section button:hover {
+  background-color: #4444aa;
+}

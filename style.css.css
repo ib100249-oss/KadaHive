@@ -1,0 +1,130 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: whitesmoke; /* light neutral background */
+  color: grey; /* better readability */
+}
+
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    background-color: #2c3e50; /* dark nav background */
+    padding: 1rem;
+    margin: 0;
+    justify-content: center;
+  }
+
+  nav a {
+    color: #ecf0f1; /* light text on dark background */
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+section {
+  padding: 2rem;
+}
+
+footer {
+  background-color: #2c3e50; /* matches nav */
+  color: #ecf0f1;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* Contact Box */
+.contact-box {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  width: 300px;
+  margin: auto;
+  border-radius: 55px;
+}
+
+.contact-box h2 {
+  margin-bottom: 20px;
+  text-align: center;
+  color: #2c3e50;
+ border-radius: 55px;
+}
+
+.contact-box input, 
+.contact-box textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 15px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  resize: none;
+  font-size: 14px;
+  border-radius: 55px;
+}
+
+.contact-box button {
+  width: 100%;
+  padding: 12px;
+  background-color: #27ae60; /* green primary button */
+  color: rgb(10, 10, 10);
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  border-radius: 55px;
+}
+
+.contact-box button:hover {
+  background-color: #219150;
+  border-radius: 55px;
+}
+
+/* Sign-in Section */
+.signin-section {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #ffffff;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  text-align: center;
+  border-radius: 55px;
+}
+
+.signin-section h2 {
+  margin-bottom: 20px;
+  color: #000000;
+}
+
+.signin-section input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  border-radius: 15px;
+}
+
+.signin-section button {
+  width: 100%;
+  padding: 12px;
+  background-color: #2980b9; /* blue primary button */
+  color: white;
+  border: none;
+  font-size: 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  border-radius: 15px;
+}
+
+.signin-section button:hover {
+  background-color: #1f6391;
+}

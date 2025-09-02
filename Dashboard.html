@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>KadaHive | Dashboard</title>`
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-900">
+
+  <div class="flex min-h-screen">
+
+    <!-- Sidebar -->
+    <aside class="w-64 bg-white shadow-lg flex flex-col">
+      <div class="p-6 border-b">
+        <img src="images/images.jpg" alt="Kadahive Logo" class="w-20 mx-auto rounded-full">
+        <h2 class="mt-3 text-center font-bold text-lg">Kadahive</h2>
+      </div>
+      <nav class="flex-1 p-4 space-y-3">
+        <a href="dashboard.html" class="block px-4 py-2 rounded-lg hover:bg-gray-200">🏠 Dashboard</a>
+        <a href="login.html" class="block px-4 py-2 rounded-lg hover:bg-gray-200">🔑 Login</a>
+        <a href="signin.html" class="block px-4 py-2 rounded-lg hover:bg-gray-200">📝 Sign Up</a>
+        <section id="sign up">
+          <link rel="stylesheet" href="Sign in.html">
+        </section>
+        <a href="manageaccount.html" class="block px-4 py-2 rounded-lg hover:bg-gray-200">⚙️ Manage Account</a>
+      </nav>
+      <div class="p-4 border-t">
+        <button class="w-full bg-red-500 text-white py-2 rounded-lg hover:bg-red-600">Logout</button>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 p-6">
+
+      <!-- Top Bar -->
+      <header class="flex justify-between items-center mb-6">
+        <h1 class="text-2xl font-bold">Welcome to KadaHive Dashboard</h1>
+        <input type="text" placeholder="Search..." class="border rounded-lg px-3 py-1">
+      </header>
+
+      <!-- Cards -->
+      <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-6">
+        <div class="bg-white p-4 rounded-xl shadow hover:shadow-lg">
+          <h3 class="font-semibold">Number of students</h3>
+          <p class="text-3xl font-bold mt-2">1,245</p>
+        </div>
+        <div class="bg-white p-4 rounded-xl shadow hover:shadow-lg">
+          <h3 class="font-semibold">Projects</h3>
+          <p class="text-3xl font-bold mt-2">87</p>
+        </div>
+        <div class="bg-white p-4 rounded-xl shadow hover:shadow-lg">
+          <h3 class="font-semibold">amounts</h3>
+          <td class="p-3 text-yellow-600">Pending</td>
+        </div>
+        <div class="bg-white p-4 rounded-xl shadow hover:shadow-lg">
+          <h3 class="font-semibold">Tasks</h3>
+          <p class="text-3xl font-bold mt-2">34</p>
+        </div>
+      </section>
+
+      <!-- Activity Section -->
+      <section class="bg-white p-6 rounded-xl shadow mb-6">
+        <h2 class="text-xl font-bold mb-4">Recent Activity</h2>
+        <ul class="space-y-3">
+          <li>✅create an account</li>
+          <li>💼 New User joined the platform</li>
+          <li>📊 Revenue report generated</li>
+        </ul>
+      </section>
+
+      <!-- Table Section -->
+      <section class="bg-white p-6 rounded-xl shadow">
+        <h2 class="text-xl font-bold mb-4">User Accounts</h2>
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr>
+              <th class="border-b p-3">Name</th>
+              <th class="border-b p-3">Email</th>
+              <th class="border-b p-3">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="p-3">New User</td>
+              <td class="p-3">newuser@example.com</td>
+              <td class="p-3 text-green-600">pending</td>
+            </tr>
+            <tr>
+              <td class="p-3">New User</td>
+              <td class="p-3">newuser@example.com</td>
+              <td class="p-3 text-yellow-600">Pending</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+
+</body>
+</html>
